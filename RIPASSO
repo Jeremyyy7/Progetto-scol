@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Rivoluzione Russa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #FF0000;
+        }
+        .content {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .content img {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+        }
+        a {
+            color: #FF0000;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>La Rivoluzione Russa del 1917</h1>
+        <p>Un viaggio nella storia che ha cambiato il destino della Russia e del mondo</p>
+            <img src="progetto/immagine4.jpg">
+    </header>
+
+    <section>
+        <h2>Introduzione</h2>
+        <p>La Rivoluzione Russa del 1917 è stata un evento cruciale nella storia mondiale, che ha portato alla caduta dell'Impero Russo e alla creazione dell'Unione Sovietica.<br> Questo evento ha avuto un impatto duraturo sul mondo, influenzando la politica globale per decenni a venire.</p>
+    </section>
+
+    <section>
+        <h2>Le Cause della Rivoluzione</h2>
+        <div class="content">
+            <p>Le cause principali della rivoluzione erano la disuguaglianza sociale ed economica, la dura repressione della monarchia zarista e le terribili condizioni di vita dei contadini e dei lavoratori.<br> Inoltre, la partecipazione della Russia alla Prima Guerra Mondiale aggravò ulteriormente la situazione economica e politica.</p>
+            <img src="progetto/immagine2.jpg">
+        </div>
+    </section>
+
+    <section>
+        <h2>Eventi Cruciale</h2>
+        <div class="content">
+            <p>Nel febbraio del 1917, una serie di proteste e scioperi portarono all'abdicazione dello zar Nicola II.<br> In ottobre, i Bolscevichi, guidati da Lenin, presero il potere con la Rivoluzione d'Ottobre, rovesciando il governo provvisorio e instaurando un regime socialista.</p>
+            <img src="progetto/immagine3.jpg">
+        </div>
+    </section>
+
+    <section>
+        <h2>Le Figure Principali</h2>
+        <div class="content">
+            <p>Tra i protagonisti più importanti della Rivoluzione Russa ci sono:</p>
+            <ul>
+                <li><strong>Vladimir Lenin:</strong> Fondatore del partito Bolscevico e leader della Rivoluzione d'Ottobre.</li>
+                <li><strong>Leon Trotsky:</strong> Comandante dell'Armata Rossa e teorico della rivoluzione.</li>
+                <li><strong>Nicola II:</strong> L'ultimo zar della Russia, abdicato durante la rivoluzione.</li>
+            </ul>
+            <img src="progetto/immagine1.jpg">
+        </div>
+    </section>
+
+    <section>
+        <h2>Le Conseguenze</h2>
+        <p>La Rivoluzione Russa portò alla fine della monarchia e alla nascita dell'Unione Sovietica, che esistette fino al 1991. La rivoluzione ispirò altri movimenti comunisti nel mondo e cambiò radicalmente l'orientamento politico globale. La guerra civile russa tra i Bolscevichi (Armata Rossa) e le forze controrivoluzionarie (Armata Bianca) durò fino al 1922.</p>
+    </section>
+
+    <footer>
+        <p>Creato per scopi educativi. Fonte: Wikipedia</p>
+        <p><a href="https://it.wikipedia.org/wiki/Rivoluzione_russa" target="_blank">Scopri di più sulla Rivoluzione Russa su Wikipedia</a></p>
+    </footer>
+
+</body>
+</html>
